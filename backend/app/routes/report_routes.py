@@ -3,10 +3,32 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.database import get_db
 from app.services import report_service
 from app.utils.summarizer import summarize_report
+from app.utils.recommender import get_service_recommendation
+from pydantic import BaseModel
+
+
 import PyPDF2
 import io
 
 router = APIRouter()
+
+class SuggestionRequest(BaseModel):
+    diagnosis: str
+
+@router.post("/suggest")
+async def suggest_service(request: SuggestionRequest):
+    return await get_service_recommendation(request.diagnosis)
+
+# QnA Request Model
+class QnaRequest(BaseModel):
+    context: str | None = None
+    question: str
+
+@router.post("/qna")
+async def ask_medical_assistant_route(request: QnaRequest):
+    from app.utils.medical_assistant import ask_medical_assistant
+    answer = await ask_medical_assistant(request.context, request.question)
+    return {"answer": answer}
 
 @router.post("/upload")
 async def upload_report(
@@ -54,7 +76,7 @@ async def upload_report(
             extracted_text = "Mock OCR (Unrecognized file content): Patient reports severe pain. MRI reveals moderate swelling and inflammation in the affected area. No fracture seen."
 
     # 2. Summarize
-    summary = summarize_report(extracted_text)
+    summary = await summarize_report(extracted_text)
     
     # 3. Save to DB
     saved_report = await report_service.save_report_summary(db, filename, extracted_text, summary)

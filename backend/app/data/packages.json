@@ -1,0 +1,122 @@
+[
+    {
+        "id": "cardio_prem_1",
+        "Package Name": "Comprehensive Heart Care Premium",
+        "Department": "Cardiac Sciences",
+        "Price": "$12,000",
+        "Category": "Premium",
+        "Inclusions": [
+            "Robotic Surgery",
+            "5-Star Suit Stay",
+            "Post-op Rehab",
+            "24/7 Nurse",
+            "Airport Pickup"
+        ],
+        "Duration": "14 Days",
+        "Hospital Tier": "Tier 1"
+    },
+    {
+        "id": "cardio_budg_1",
+        "Package Name": "Essential Heart Bypass",
+        "Department": "Cardiac Sciences",
+        "Price": "$7,500",
+        "Category": "Budget-Friendly",
+        "Inclusions": [
+            "Standard Surgery",
+            "Private Room",
+            "Standard Meals",
+            "Consultation"
+        ],
+        "Duration": "10 Days",
+        "Hospital Tier": "Tier 2"
+    },
+    {
+        "id": "ortho_prem_1",
+        "Package Name": "Titanium Spine Reconstruction",
+        "Department": "Orthopedics",
+        "Price": "$15,000",
+        "Category": "Premium",
+        "Inclusions": [
+            "Minimally Invasive Surgery",
+            "Swiss Implants",
+            "Hydrotherapy Rehab",
+            "Business Class Transfers"
+        ],
+        "Duration": "21 Days",
+        "Hospital Tier": "Tier 1"
+    },
+    {
+        "id": "ortho_budg_1",
+        "Package Name": "Standard Spine Fixation",
+        "Department": "Orthopedics",
+        "Price": "$6,800",
+        "Category": "Budget-Friendly",
+        "Inclusions": [
+            "Laminectomy/Discectomy",
+            "Twin Sharing Room",
+            "Basic Physio",
+            "Follow-up Video Call"
+        ],
+        "Duration": "7 Days",
+        "Hospital Tier": "Tier 2"
+    },
+    {
+        "id": "neuro_prem_1",
+        "Package Name": "Advanced Neuro-Navigation Surgery",
+        "Department": "Neurology",
+        "Price": "$18,000",
+        "Category": "Premium",
+        "Inclusions": [
+            "Gamma Knife/CyberKnife",
+            "Private Suite",
+            "Cognitive Therapy",
+            "Dedicated Neuro-team"
+        ],
+        "Duration": "15 Days",
+        "Hospital Tier": "Tier 1"
+    },
+    {
+        "id": "neuro_budg_1",
+        "Package Name": "Standard Brain Tumor Resection",
+        "Department": "Neurology",
+        "Price": "$8,500",
+        "Category": "Budget-Friendly",
+        "Inclusions": [
+            "Microscoped Surgery",
+            "Private Room",
+            "Standard Meds",
+            "Post-op Monitor"
+        ],
+        "Duration": "12 Days",
+        "Hospital Tier": "Tier 2"
+    },
+    {
+        "id": "transplant_prem_1",
+        "Package Name": "Liver Transplant Gold",
+        "Department": "Transplants",
+        "Price": "$45,000",
+        "Category": "Premium",
+        "Inclusions": [
+            "Living Donor Surgery",
+            "ICU Isolation",
+            "Lifetime Meds Discounts",
+            "Luxury Apartment for Family (1 Month)"
+        ],
+        "Duration": "45 Days",
+        "Hospital Tier": "Tier 1"
+    },
+    {
+        "id": "transplant_budg_1",
+        "Package Name": "Standard Kidney Transplant",
+        "Department": "Transplants",
+        "Price": "$12,000",
+        "Category": "Budget-Friendly",
+        "Inclusions": [
+            "Donor Surgery",
+            "Standard ICU",
+            "1 Month Follow-up"
+        ],
+        "Duration": "25 Days",
+        "Hospital Tier": "Tier 2"
+    }
+]

@@ -4,11 +4,10 @@
     <div class="space-y-8">
       <div v-for="(step, index) in steps" :key="index" class="relative flex items-start pl-10 group">
         <div 
-            class="absolute left-0 w-8 h-8 rounded-full border-2 flex items-center justify-center bg-white z-10 transition-colors"
-            :class="step.completed ? 'border-green-500 text-green-500' : 'border-gray-300 text-gray-400'"
+            class="absolute left-0 w-8 h-8 rounded-full border-2 flex items-center justify-center z-10 transition-colors font-bold"
+            :class="step.completed ? 'bg-green-500 border-green-500 text-white' : 'bg-gray-200 border-gray-200 text-gray-600'"
         >
-            <span v-if="step.completed">✓</span>
-            <span v-else>{{ index + 1 }}</span>
+            <span>{{ index + 1 }}</span>
         </div>
         
         <div class="flex-1 bg-white p-4 rounded-lg border border-gray-100 shadow-sm hover:shadow-md transition-shadow cursor-pointer">

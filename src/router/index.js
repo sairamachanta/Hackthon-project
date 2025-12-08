@@ -16,7 +16,8 @@ const routes = [
     { path: '/hospitals/:id', component: HospitalDetail, name: 'HospitalDetail' },
     { path: '/recovery', component: RecoveryDashboard, name: 'Recovery' },
     { path: '/assistant', component: GlobalAssistant, name: 'Assistant' },
-    { path: '/services', component: ServicesDirectory, name: 'Services' }
+    { path: '/services', component: ServicesDirectory, name: 'Services' },
+    { path: '/treatment/:name', component: () => import('../views/TreatmentDetail.vue'), name: 'TreatmentDetail' }
 ]
 
 const router = createRouter({
